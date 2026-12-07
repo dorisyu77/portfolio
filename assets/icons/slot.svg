@@ -1,0 +1,16 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 老虎機（現況同題材）：機身 + 三軸視窗 + 出獎口 + 側邊拉桿。
+       ⚠️ 第一版拉桿的球只有 r=3.5、機身下方是一條裸線，
+       球看起來像斷掉的雜點、裸線像多畫的。改成球放大到 r=4.5、下方改成出獎口矩形。
+       與 slotgame（純 777 牌面）的分工：slot 有機身與拉桿。 -->
+  <rect x="10" y="14" width="38" height="40" rx="5"/>
+  <rect x="16" y="21" width="26" height="14" rx="2"/>
+  <path d="M24.7 21 V35"/>
+  <path d="M33.3 21 V35"/>
+  <rect x="17" y="42" width="24" height="7" rx="2"/>
+  <path d="M48 28 H52 V19"/>
+  <circle cx="52" cy="14.5" r="4.5"/>
+</svg>

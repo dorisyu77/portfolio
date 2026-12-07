@@ -1,0 +1,27 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 瀏覽／搜尋：清單三行 + 放大鏡，與現況同題材。
+       三行長度遞減是為了避開放大鏡的圓：第 2、3 行若等長會撞進圓的左緣。
+
+       ⚠️ 這張要手寫 <g id="solid">：放大鏡的鏡片是**該留空的封閉區域**，
+       自動衍生的 binary_fill_holes 會把它填滿，整個放大鏡變成一顆黑球。
+       實心層用兩個同心圓 + fill-rule="evenodd" 做成鏡框，鏡片才留得住。 -->
+  <g id="line">
+    <path d="M8 20 H30"/>
+    <path d="M8 30 H24"/>
+    <path d="M8 40 H20"/>
+    <circle cx="40" cy="34" r="12"/>
+    <path d="M48.5 42.5 L57 51"/>
+  </g>
+  <g id="solid" fill="#000" stroke="none">
+    <path d="M8 18 H30 V22 H8 Z"/>
+    <path d="M8 28 H24 V32 H8 Z"/>
+    <path d="M8 38 H20 V42 H8 Z"/>
+    <path fill-rule="evenodd"
+          d="M54 34 A14 14 0 1 0 26 34 A14 14 0 1 0 54 34 Z
+             M48 34 A8 8 0 1 1 32 34 A8 8 0 1 1 48 34 Z"/>
+    <path d="M47.5 50.3 L50.3 47.5 L59 56.2 L56.2 59 Z"/>
+  </g>
+</svg>

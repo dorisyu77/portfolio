@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doris Yu｜UI/UX Designer Portfolio 2026</title>
+<meta name="description" content="Doris Yu — 10 年 UI/UX 與網頁設計經驗。多品牌設計系統、官網、品牌主視覺、LINE 與 AI 系統，從設計到上線驗收。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%231F4D3A%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23F3D98B%27/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Work+Sans:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F5F5F0; --sage:#E4EBE6; --sage-ink:#C9D5CC; --cream:#FBFAF5;
+    --forest:#1F4D3A; --butter:#F3D98B; --lavender:#DEDDF4; --mint:#D5EDDF; --pink:#F7D9DE;
+    --ink:#16201B; --muted:#4B5563; --line:rgba(22,32,27,.12);
+    --radius-xl:40px; --radius-lg:24px; --radius-pill:999px;
+    --font-head:"Outfit","Noto Sans TC",system-ui,sans-serif;
+    --font-body:"Work Sans","Noto Sans TC",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--font-head);margin:0;line-height:1.2;letter-spacing:-.01em}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .label{font-family:var(--font-head);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0}
+  .soft{color:var(--muted)}
+  :focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:8px}
+
+  /* nav */
+  .nav{position:sticky;top:0;z-index:20;background:rgba(245,245,240,.85);backdrop-filter:blur(12px)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--font-head);font-weight:600;font-size:18px;text-decoration:none}
+  .logo i{width:30px;height:30px;border-radius:10px;background:var(--forest);display:grid;place-items:center}
+  .nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
+  .nav ul a{display:block;padding:8px 16px;border-radius:var(--radius-pill);text-decoration:none;font-size:15px;transition:background .2s}
+  .nav ul a:hover{background:var(--sage)}
+  .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:var(--radius-pill);font-family:var(--font-head);font-weight:500;font-size:16px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,background .2s;cursor:pointer}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{background:var(--forest);border-color:var(--forest);color:#fff}
+  .btn.ghost{background:transparent}
+
+  /* hero */
+  .hero{padding:24px 0 0}
+  .hero-panel{position:relative;background:var(--sage);border-radius:var(--radius-xl);padding:56px clamp(24px,5vw,72px) 72px;overflow:hidden}
+  .giant{font-family:var(--font-head);font-weight:600;font-size:clamp(88px,17vw,240px);line-height:.85;color:var(--sage-ink);letter-spacing:-.04em;margin:0 0 -40px;user-select:none}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .butter{background:var(--butter);border-radius:var(--radius-xl);padding:clamp(28px,4vw,48px)}
+  .butter .who{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+  .butter .who i{width:44px;height:44px;border-radius:14px;background:var(--forest);display:grid;place-items:center}
+  .butter .who small{display:block;font-size:14px;line-height:1.4}
+  .butter h1{font-size:clamp(30px,3.6vw,48px);word-break:keep-all;color:var(--forest);font-weight:600}
+  .butter p{font-size:17px;margin:18px 0 26px;max-width:520px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+
+  /* stacked playful cards */
+  .stack{position:relative;height:440px}
+  .card{position:absolute;width:min(190px,46%);border-radius:var(--radius-lg);padding:20px 22px;box-shadow:0 18px 40px -18px rgba(22,32,27,.35);background:#fff}
+  .card b{display:block;font-family:var(--font-head);font-size:40px;line-height:1;font-weight:600;color:var(--forest)}
+  .card span{display:block;font-size:14px;margin-top:8px;line-height:1.45}
+  .card svg{position:absolute;top:16px;right:16px}
+  .c1{background:var(--pink);top:0;left:0;transform:rotate(-6deg)}
+  .c2{background:var(--lavender);top:56px;right:0;transform:rotate(5deg)}
+  .c3{background:#fff;top:228px;left:2%;transform:rotate(4deg)}
+  .c4{background:var(--mint);top:270px;right:0;transform:rotate(-4deg)}
+  .doodle{position:absolute;pointer-events:none}
+
+  /* about */
+  section{padding:96px 0}
+  .about{display:grid;grid-template-columns:1.4fr .8fr;gap:clamp(32px,6vw,96px);align-items:start}
+  .about h2,.sec-head h2{font-size:clamp(30px,3.6vw,46px);font-weight:600;margin:18px 0 26px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{font-size:15px;padding:8px 18px;border:1.5px solid var(--line);border-radius:var(--radius-pill);background:#fff}
+  .meta{display:grid;gap:0}
+  .meta div{padding:16px 0;border-bottom:1px solid var(--line)}
+  .meta small{display:block;font-size:13px;color:var(--muted)}
+  .meta strong{font-family:var(--font-head);font-weight:500;font-size:20px}
+
+  /* case */
+  .case{background:var(--cream);border-radius:var(--radius-xl);padding:clamp(28px,5vw,64px);margin-bottom:32px}
+  .case-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+  .case-head h3{font-size:clamp(28px,3.4vw,44px);font-weight:600;margin-top:12px;word-break:keep-all}
+  .case-head .role{margin:10px 0 0;font-size:15px;color:var(--muted)}
+  .num{font-family:var(--font-head);font-weight:600;color:var(--forest)}
+  .ps{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+  .ps-card{border-radius:var(--radius-lg);padding:28px}
+  .ps-card.problem{background:var(--mint)}
+  .ps-card.solution{background:var(--lavender);margin-top:56px}
+  .ps-card header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .ps-card h4{font-family:var(--font-head);font-size:26px;font-weight:500;margin:0}
+  .ps-card .ico{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(31,77,58,.75)}
+  .ps-card.solution .ico{background:#6E6AA8}
+  .ps-card p{margin:0 0 10px}
+  .ps-card ul{margin:0;padding-left:20px}
+  .ps-card li{margin:6px 0}
+  .results{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+  .results div{background:#fff;border-radius:var(--radius-lg);padding:22px 24px;border:1.5px solid var(--line)}
+  .results b{display:block;font-family:var(--font-head);font-size:34px;font-weight:600;color:var(--forest);line-height:1.1}
+  .results span{font-size:14px;color:var(--muted)}
+  .shot{margin:32px 0 0;background:var(--sage);border-radius:var(--radius-lg);padding:clamp(12px,2vw,24px)}
+  .shot img{border-radius:14px}
+  .shot img[src$=".gif"]:not(.phone){width:100%}
+  .shot video{width:100%;height:auto;display:block;border-radius:14px;background:#000}
+  .shot figcaption{font-size:14px;color:var(--muted);margin-top:12px}
+  .duo{display:grid;grid-template-columns:3fr 1fr;gap:clamp(12px,2vw,20px);align-items:start}
+  .duo.even{grid-template-columns:1fr 1fr}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,20px);align-items:start}
+  .kiosk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(12px,2vw,24px);align-items:center}
+  .kiosk>img{border-radius:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.4vw,16px)}
+  .grid3.two{grid-template-columns:repeat(2,1fr)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,20px)}
+  .ba figure{margin:0;position:relative}
+  .ba .tag{position:absolute;top:12px;left:12px;font-family:var(--font-head);font-size:13px;font-weight:600;letter-spacing:.08em;padding:4px 12px;border-radius:var(--radius-pill);background:#fff;color:var(--ink)}
+  .ba .tag.after{background:var(--forest);color:#fff}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,20px)}
+  .gallery img:nth-child(odd){transform:rotate(-1.5deg)}
+  .gallery img:nth-child(even){transform:rotate(1.5deg)}
+
+  /* side projects */
+  .side{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .side article{border-radius:var(--radius-lg);padding:20px;box-shadow:0 18px 40px -22px rgba(22,32,27,.35)}
+  .side article:nth-child(1){background:var(--pink);transform:rotate(-1.5deg)}
+  .side article:nth-child(2){background:var(--lavender);transform:rotate(1deg)}
+  .side article:nth-child(3){background:var(--mint);transform:rotate(-1deg)}
+  .side .pic{background:#fff;border-radius:16px;overflow:hidden;aspect-ratio:4/3;display:grid;place-items:center}
+  .side .pic img{width:100%;height:100%;object-fit:cover}
+  .side .pic.pets{grid-template-columns:1.6fr 1fr;padding:10px;gap:10px}
+  .side .pic.pets img{object-fit:contain;height:auto;max-height:100%}
+  .side .pic.brand{aspect-ratio:auto;grid-template-columns:1.6fr 1fr;grid-template-rows:auto;align-items:center;padding:12px;gap:10px;background:#fff}
+  .side .pic.brand img{object-fit:contain;border-radius:6px;box-shadow:0 4px 12px -6px rgba(0,0,0,.3)}
+  .side h3{font-size:22px;font-weight:600;margin:18px 0 6px}
+  .side p{margin:0;font-size:15px}
+
+  /* timeline */
+  .tl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .tl li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .tl time{font-family:var(--font-head);font-weight:500;color:var(--muted)}
+  .tl strong{font-family:var(--font-head);font-size:20px;font-weight:600}
+  .tl p{margin:4px 0 0;color:var(--muted)}
+
+  /* contact */
+  .contact{background:var(--forest);color:#fff;border-radius:var(--radius-xl);padding:clamp(32px,6vw,80px);display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end}
+  .contact h2{font-size:clamp(30px,4vw,52px);font-weight:600;word-break:keep-all}
+  .contact h2 span{color:var(--butter)}
+  .contact .cta{justify-content:flex-end}
+  .contact .btn{border-color:#fff;color:#fff}
+  .contact .btn.primary{background:var(--butter);border-color:var(--butter);color:var(--forest)}
+  .note{font-size:14px;color:var(--muted);text-align:center;margin:28px 0 40px}
+
+  .reveal{opacity:0;transform:translateY(12px);transition:opacity .35s ease-out,transform .35s ease-out}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
+
+  @media (max-width:960px){
+    .hero-grid,.about,.ps,.contact{grid-template-columns:1fr}
+    .ps-card.solution{margin-top:0}
+    .stack{height:400px;max-width:460px;width:100%;margin-inline:auto}
+    .nav ul{display:none}
+    .side{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .contact .cta{justify-content:flex-start}
+  }
+  @media (max-width:560px){
+    .hero-panel{padding:32px 20px 40px}
+    .giant{margin-bottom:-18px}
+    .stack{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:12px 4px}
+    .card{position:relative;inset:auto;width:auto;padding:16px}
+    .stack .doodle{display:none}
+    .card b{font-size:30px}
+    .results,.ba,.duo,.duo.even,.side,.trio,.kiosk,.grid3.two{grid-template-columns:1fr}
+    .kiosk>img{max-width:300px;margin-inline:auto}
+    .duo .phone{max-width:240px;margin-inline:auto}
+    .grid3.admin{grid-template-columns:1fr 1fr}
+    .tl li{grid-template-columns:1fr;gap:4px}
+    .case-head h3,.contact h2{word-break:normal;overflow-wrap:anywhere}
+    .case-head>div{min-width:0;flex:1 1 100%}
+    section{padding:64px 0}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="主選單"><div class="wrap">
+  <a class="logo" href="#top"><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F3D98B" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18"/></svg></i>Doris Yu</a>
+  <ul>
+    <li><a href="#about">關於</a></li>
+    <li><a href="#work">作品</a></li>
+    <li><a href="#product">版型</a></li>
+    <li><a href="#side">小作品</a></li>
+    <li><a href="#exp">經歷</a></li>
+    <li><a href="#contact">聯絡</a></li>
+  </ul>
+  <a class="btn primary" href="mailto:reality520@gmail.com">聯絡我</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-panel">
+    <p class="giant" aria-hidden="true">Portfolio</p>
+    <div class="hero-grid">
+      <div class="butter">
+        <div class="who">
+          <i aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F3D98B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="4"/><rect x="3" y="13" width="8" height="8" rx="4"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></i>
+          <small><strong>UI/UX Designer</strong><br>Web · Brand · System</small>
+        </div>
+        <h1>把想法做成<br>看得到、<wbr>用得上的產品。</h1>
+        <p>我是 Doris，10 年 UI/UX 與網頁設計經驗。從多品牌設計系統、官網、品牌主視覺到 LINE 與 AI 系統，我從規格、設計、切版一路做到上線驗收。</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">看作品</a>
+          <a class="btn ghost" href="Resume_DorisYu.pdf" download="Resume_DorisYu_游筱君.pdf">下載履歷 PDF</a>
+        </div>
+      </div>
+
+      <div class="stack" aria-label="代表數字">
+        <div class="card c1"><b>63</b><span>張電子名片主視覺，跨 17 種產業</span></div>
+        <div class="card c2"><svg width="22" height="22" viewBox="0 0 24 24" fill="#6E6AA8" aria-hidden="true"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg><b>9</b><span>個功能模組的 AI 訴訟後台規格</span></div>
+        <div class="card c3"><b>8</b><span>種點餐機付款方式</span></div>
+        <div class="card c4"><b>76</b><span>組品牌主題共用一套元件</span></div>
+        <svg class="doodle" style="left:42%;top:196px" width="60" height="40" viewBox="0 0 60 40" fill="none" stroke="#1F4D3A" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 30c8-18 14-18 18 0s10 18 18 0 12-18 18 0"/></svg>
+        <svg class="doodle" style="right:10%;bottom:6px" width="28" height="28" viewBox="0 0 24 24" fill="#F3D98B" stroke="#1F4D3A" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/></svg>
+      </div>
+    </div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap about">
+  <div class="reveal">
+    <p class="label">About me</p>
+    <h2>從網頁切版起步，<span class="soft">把設計做到能上線、能驗收、能營運。</span></h2>
+    <div class="pills">
+      <span class="pill">設計系統</span><span class="pill">網站設計</span><span class="pill">品牌主視覺</span><span class="pill">系統規格</span><span class="pill">LINE 整合</span><span class="pill">AI 工作流</span><span class="pill">HTML / CSS</span><span class="pill">驗收 QA</span>
+    </div>
+  </div>
+  <div class="meta reveal">
+    <div><small>Role</small><strong>UI/UX Designer</strong></div>
+    <div><small>Experience</small><strong>10 年 · 網站與系統設計</strong></div>
+    <div><small>Clients</small><strong>遊戲平台 · 中小企業 · 律師事務所</strong></div>
+  </div>
+</div></section>
+
+<section id="work" style="padding-top:0"><div class="wrap">
+
+  <!-- 01 -->
+  <article class="case reveal" id="case-web">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">01</span> · Brand Website</p>
+        <h3>科技公司品牌官網，<span class="soft">讓一個角色帶客人逛完整個網站。</span></h3>
+        <p class="role">接案專案｜品牌官網：角色設定、主視覺、UI、前端、上線</p>
+      </div>
+      <div class="pills"><span class="pill">Astro</span><span class="pill">手繪主視覺</span><span class="pill">中／英</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>新成立的科技公司沒有知名度。台中的網站設計公司很多，套版官網看起來都差不多，客人看完也記不得是哪一家。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>設定品牌角色：戴耳機、踩滑板、夾著筆電，呼應標語 KEEP ROLLING。</li>
+          <li>用 AI 生成手繪風場景，再分層去背，做成滑板穿過街景、飛上天、夜裡加班的捲動場景。</li>
+          <li>產品頁和服務頁共用一份樣板，中英雙語；諮詢表單直接寫進 Google 試算表並寄通知信。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>4 + 4</b><span>產品頁與服務頁，由同一份樣板產生</span></div>
+      <div><b>2 種語言</b><span>中文與英文</span></div>
+      <div><b>1 個角色</b><span>延伸到名片、LINE 頭像和桌寵</span></div>
+    </div>
+    <figure class="shot">
+      <div class="duo">
+        <video src="assets/video/web-scroll.mp4" poster="assets/video/web-scroll-poster.webp" autoplay muted loop playsinline preload="metadata" width="1280" height="800" aria-label="品牌官網桌機版從首頁捲到頁尾的動態錄影：角色滑過城市海邊、四間產品小店、名片作品牆與流程區"></video>
+        <img class="phone" src="assets/brand/web-375.webp" alt="品牌官網手機版首頁" loading="lazy" width="375" height="812">
+      </div>
+      <figcaption>左：桌機版實際捲動錄影，產品區把 4 套產品畫成街上的 4 間小店，角色隨捲動滑過。右：手機 375 首頁，角色和背景分層重排，不是直接縮小。（品牌名稱已遮蔽）</figcaption>
+    </figure>
+  </article>
+
+  <!-- 02 -->
+  <article class="case reveal" id="case-law-web">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">02</span> · Website Redesign</p>
+        <h3>律師事務所官網改版，<span class="soft">從 Wix 套版到自己能管理的網站。</span></h3>
+        <p class="role">客戶專案（台中某律師事務所）｜視覺設計、前端、後台 CMS、上線</p>
+      </div>
+      <div class="pills"><span class="pill">前後端分離</span><span class="pill">後台 CMS</span><span class="pill">SEO</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>舊站用 Wix 免費版，最上方一直掛著 Wix 廣告列，配圖是筆電和咖啡的通用圖庫，看不出律師的專業。內容要改也得找人幫忙。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>重新設計成深色書房風，襯線字標題，整體更沉穩。</li>
+          <li>做一套後台，事務所自己就能改各區塊文字、案例分享、收費標準，也能看客戶留言。</li>
+          <li>加上法律顧問專頁、結構化資料和 LINE 浮動按鈕，讓搜尋和諮詢更容易。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>0</b><span>Wix 廣告列</span></div>
+      <div><b>4 類</b><span>後台自己管：區塊文字、案例、圖片、留言</span></div>
+      <div><b>2 套</b><span>測試站與正式站，各自獨立資料庫</span></div>
+    </div>
+    <figure class="shot">
+      <div class="ba">
+        <figure><span class="tag">BEFORE</span><img src="assets/brand/law-before.webp" alt="改版前的 Wix 官網首頁，上方有 Wix 廣告列" loading="lazy" width="1440" height="900"></figure>
+        <figure><span class="tag after">AFTER</span><video src="assets/video/law-scroll.mp4" poster="assets/video/law-scroll-poster.webp" autoplay muted loop playsinline preload="metadata" width="1000" height="626" aria-label="改版後官網從首頁捲到頁尾的動態錄影：深色書房首屏、法律顧問、律師介紹、服務項目、收費標準與聯絡區"></video></figure>
+      </div>
+      <figcaption>左：改版前。右：改版後。事務所名稱已遮蔽。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 03 -->
+  <article class="case reveal" id="case-lawdesk">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">03</span> · SaaS · LINE · AI</p>
+        <h3>AI 訴訟後台，<span class="soft">把散在 LINE 群組的案件整理好。</span></h3>
+        <p class="role">客戶專案（某律師事務所）｜需求訪談、系統規格、後台介面、驗收測試</p>
+      </div>
+      <div class="pills"><span class="pill">LINE Bot</span><span class="pill">Web 後台</span><span class="pill">AI 訴狀</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>律師和當事人都在 LINE 群組溝通，案情、照片、檔案和法院通知全混在聊天紀錄裡。要寫訴狀時得一則一則往回翻。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>定下核心規則「一個群組就是一個案件」，bot 在群組裡自動收集檔案並歸到對的案件。</li>
+          <li>Web 後台管理客戶、案件、行事曆和法院通知書，再由 AI 依案件資料產生訴狀草稿。</li>
+          <li>我負責規格書和後台介面流程，並建立測試資料，逐項驗收、開 bug 追蹤到修好。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>9 個</b><span>功能模組（帳號、客服、案件、訴狀…）</span></div>
+      <div><b>5 版</b><span>規格書迭代（v4 → v8）</span></div>
+      <div><b>15 個</b><span>後台功能頁（行事曆、客戶、案件、訴狀範本…）</span></div>
+    </div>
+    <figure class="shot">
+      <img src="assets/lawdesk/lawdesk.webp" alt="AI 訴訟後台實際操作錄影：儀表板、月行事曆、客戶管理、案件列表、案件詳情、訴狀範本與 AI 設定依序切換" loading="lazy" width="1600" height="824">
+      <figcaption>後台實際畫面依序切換：儀表板 → 行事曆 → 客戶 → 案件 → 案件詳情 → 訴狀範本 → AI 設定。（事務所名稱、當事人與人員姓名、聯絡資料都已遮蔽）</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="duo even">
+        <img src="assets/lawdesk/calendar.webp" alt="月行事曆：開庭與預約依負責人顏色區分，人名已遮蔽" loading="lazy" width="1600" height="824">
+        <img src="assets/lawdesk/cases.webp" alt="案件列表：每個 LINE 群組對應一個案件，含類別、訴訟類型與 AI 開關" loading="lazy" width="1600" height="824">
+      </div>
+      <figcaption>左：行事曆用顏色區分負責人，圖示區分預約狀態。右：案件列表，一個 LINE 群組就是一個案件，每案可單獨開關 AI 客服。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 04 -->
+  <article class="case reveal" id="case-ecard">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">04</span> · Visual Design</p>
+        <h3>電子名片主視覺，<span class="soft">一眼看出你是做哪一行。</span></h3>
+        <p class="role">接案專案｜電子名片服務：風格企劃、AI 生圖、排版、逐字校對</p>
+      </div>
+      <div class="pills"><span class="pill">2:3 直式</span><span class="pill">LINE 分享</span><span class="pill">AI 生圖</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>商會會員常在 LINE 互傳名片，但大部分只是一張大頭照加文字，滑過去就忘了，也看不出對方的產業。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>依產業挑風格：醫療用手繪速寫、室內設計用大理石、科技業用亮色幾何。</li>
+          <li>每位客戶出主視覺、服務、榮譽等卡片，統一 1000×1500 直式。</li>
+          <li>AI 生圖後逐字校對姓名和電話，並把整組併成對照表給客戶確認。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>63 張</b><span>名片主視覺</span></div>
+      <div><b>17 種</b><span>產業風格</span></div>
+      <div><b>1000×1500</b><span>統一尺寸</span></div>
+    </div>
+    <figure class="shot">
+      <div class="gallery">
+        <img src="assets/brand/ecard-AIeducation-01.webp" alt="客戶電子名片主視覺：AI 講師" loading="lazy" width="600" height="900">
+        <img src="assets/brand/ecard-Doctor-01.webp" alt="客戶電子名片主視覺：醫師" loading="lazy" width="600" height="900">
+        <img src="assets/brand/ecard-design-01.webp" alt="客戶電子名片主視覺：室內設計總監" loading="lazy" width="600" height="900">
+        <img src="assets/brand/ecard-beautiful-01.webp" alt="客戶電子名片主視覺：芳療講師" loading="lazy" width="600" height="900">
+        <img src="assets/brand/ecard-cleaning-01.webp" alt="客戶電子名片主視覺：生活服務品牌" loading="lazy" width="600" height="900">
+        <img src="assets/brand/ecard-Fragrance-01.webp" alt="客戶電子名片主視覺：香氛品牌" loading="lazy" width="600" height="900">
+      </div>
+      <figcaption>6 種產業各一張主視覺卡：AI 講師用科技藍、醫師用手繪速寫、室內設計用大理石、芳療用植物、生活服務用暖白、香氛用時尚黑白。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 05 kiosk -->
+  <article class="case reveal" id="case-kiosk">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">05</span> · Kiosk UI</p>
+        <h3>自助點餐機前台，<span class="soft">站在機台前一路點到付款。</span></h3>
+        <p class="role">接案專案｜點餐機前台 UI：流程、畫面、付款與發票</p>
+      </div>
+      <div class="pills"><span class="pill">直式觸控 1080×1920</span><span class="pill">多元支付</span><span class="pill">電子發票</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>尖峰時段櫃台排隊，點餐、客製口味、開發票和收款全靠店員。客人站在機台前要能自己點完，不懂的長輩也不能卡住。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>流程拆成一頁一件事：內用／外帶 → 桌號 → 選餐 → 購物車 → 發票 → 付款，每頁底部固定「返回」和下一步。</li>
+          <li>客製選項標清楚必選和上限，例如「麵條・必選 1 項」，選完才亮起確認，總價即時更新。</li>
+          <li>付款頁用大色塊卡片排出各家支付，發票頁用圖示說明紙本、載具、捐贈和統編。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>12 個</b><span>畫面串成一條完整點餐流程</span></div>
+      <div><b>8 種</b><span>付款方式（現金、信用卡、行動支付、電子票證）</span></div>
+      <div><b>4 種</b><span>發票選項：紙本、手機載具、捐贈碼、統編</span></div>
+    </div>
+    <figure class="shot">
+      <div class="kiosk">
+        <img src="assets/kiosk/kiosk-order.gif" alt="點餐機動畫：畫面橫向滑動切換，依序從首頁、內用外帶、桌號、選餐、購物車、發票載具到付款，點擊處有漣漪提示" loading="lazy" width="480" height="820">
+        <div class="grid3">
+          <img src="assets/kiosk/screen-131815.webp" alt="菜單頁：左側分類、右側餐點卡片" loading="lazy" width="540" height="936">
+          <img src="assets/kiosk/screen-131959.webp" alt="客製選項頁：麵條、口味、加購與數量" loading="lazy" width="540" height="936">
+          <img src="assets/kiosk/screen-132222.webp" alt="付款方式頁：八種支付卡片" loading="lazy" width="540" height="936">
+        </div>
+      </div>
+      <figcaption>左：把前台畫面放進實體機台的點餐流程動畫。右：菜單、客製選項、付款方式。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 06 temple -->
+  <article class="case reveal" id="case-temple">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">06</span> · Admin System</p>
+        <h3>宮廟點燈系統後台，<span class="soft">把香油錢和點燈名冊都數位化。</span></h3>
+        <p class="role">接案專案｜宮廟自助機的後台管理 UI</p>
+      </div>
+      <div class="pills"><span class="pill">後台管理</span><span class="pill">報表</span><span class="pill">權限</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>廟方的點燈、還願、捐款和法會報名原本靠紙本登記，對帳和找信眾資料都很花時間。導入自助機後，需要一個廟方人員也看得懂的後台。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>總覽頁先給四個大數字：發財金、點燈金、捐款、香品，再切今天、本週、本月看明細。</li>
+          <li>訂單、產品、香客資料都用同一種列表：上方新增與搜尋，點列看詳細資訊。</li>
+          <li>操作員分群組與權限，每個動作留操作紀錄。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>6 項</b><span>前台服務：還願、捐款、點燈、法會、香品、會員</span></div>
+      <div><b>10 個</b><span>後台功能頁</span></div>
+      <div><b>4 項</b><span>總覽統計：發財金、點燈金、捐款、香品</span></div>
+    </div>
+    <figure class="shot">
+      <img src="assets/gif/temple.gif" alt="宮廟後台動態展示：總覽、訂單、產品、報表、香客、權限六頁往上滑動切換" loading="lazy" width="720" height="355">
+      <figcaption>後台六個主要頁面依序往上滑動切換。</figcaption>
+    </figure>
+    <figure class="shot">
+        <div class="grid3 admin">
+          <img src="assets/temple/admin-01.webp" alt="後台總覽：發財金、點燈金、捐款、香品四個數字" loading="lazy" width="1440" height="664">
+          <img src="assets/temple/admin-02.webp" alt="訂單資料與詳細資訊彈窗" loading="lazy" width="1440" height="664">
+          <img src="assets/temple/admin-03.webp" alt="產品設定列表" loading="lazy" width="1440" height="664">
+          <img src="assets/temple/admin-04.webp" alt="銷售報表" loading="lazy" width="1440" height="664">
+          <img src="assets/temple/admin-05.webp" alt="香客資料列表" loading="lazy" width="1440" height="664">
+          <img src="assets/temple/admin-06.webp" alt="操作員權限設定" loading="lazy" width="1440" height="664">
+        </div>
+      <figcaption>後台總覽、訂單、產品、報表、香客、權限。</figcaption>
+    </figure>
+  </article>
+</div></section>
+
+<section id="product" style="padding-top:32px"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="label">Product UI · 遊戲平台</p>
+    <h2>多品牌平台的版型設計，<span class="soft">同一套設計要撐住幾十個品牌。</span></h2>
+  </div>
+
+  <!-- 07 -->
+  <article class="case reveal" id="case-goal">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">07</span> · Design System</p>
+        <h3>達標獎勵活動頁，<span class="soft">一個元件適配 76 組品牌主題。</span></h3>
+        <p class="role">在職專案｜UI 設計、設計系統、驗收標準</p>
+      </div>
+      <div class="pills"><span class="pill">Design Token</span><span class="pill">Web + mWeb</span><span class="pill">多語系</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>平台同時服務幾十個營運品牌，每個品牌都有自己的版型和配色。新的達標獎勵功能要在所有品牌上都看起來像原生設計，逐一出稿既做不完，也很難保持一致。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>初稿先用白底加彩色卡通風定下資訊架構：任務卡、階梯進度、各階條件、活動規則。</li>
+          <li>色彩分三層：基礎色票 → 語意變數 → 元件，換品牌只要換最底層的色票。</li>
+          <li>做成單頁切換器，選主題、裝置、語系就能即時預覽；每組主題都和線上畫面並排比對，主色用 ΔE 色差判定。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>76 組</b><span>品牌主題全覆蓋</span></div>
+      <div><b>2 種裝置</b><span>Web 與 mWeb</span></div>
+      <div><b>1 份</b><span>元件原始碼</span></div>
+    </div>
+    <figure class="shot">
+      <img src="assets/ocms/goal-light.webp" alt="達標獎勵活動頁初稿：淺藍白底、彩色卡通風的任務卡、階梯進度和各階條件" loading="lazy" width="1440" height="1626">
+      <figcaption>初稿：白底彩色版，先把任務卡、進度條、領取狀態的資訊層級定下來。</figcaption>
+    </figure>
+    <figure class="shot">
+      <div class="trio">
+        <img src="assets/ocms/goal-theme-blackgold.webp" alt="同一頁面套用黑金主題" loading="lazy" width="720" height="814">
+        <img src="assets/ocms/goal-theme-lightred.webp" alt="同一頁面套用淺紅主題" loading="lazy" width="720" height="814">
+        <img src="assets/ocms/goal-after-web-goal-en.webp" alt="同一頁面切換成英文版" loading="lazy" width="720" height="820">
+      </div>
+      <figcaption>同一份元件換主題和語系：黑金、淺紅、英文版。只改色彩 token 和文案，不改元件本身。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 08 -->
+  <article class="case reveal" id="case-lobby">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">08</span> · RWD · Design QA</p>
+        <h3>遊戲大廳 RWD 改版，<span class="soft">再把「看起來一樣」變成數字。</span></h3>
+        <p class="role">在職專案｜視覺與互動設計、Design QA 流程</p>
+      </div>
+      <div class="pills"><span class="pill">RWD</span><span class="pill">版本迭代</span><span class="pill">像素比對</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>大廳原本只有手機版，入口太多、分頁太雜，要擴展到平板和桌機。上線前開發和設計各自截圖靠肉眼比，2px 間距、偏掉的色值不斷流到正式環境。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>斷點依線上實際數據：≤567 兩欄、568–959 三欄、≥960 四欄，卡片寬度用百分比流動。</li>
+          <li>保留「原站原樣」當像素基準，再疊三個版本並存，讓業主直接比較。</li>
+          <li>指定寬度自動截圖，和基準做像素差異比對；比對前先檢查畫面狀態，避免拿錯的畫面來比。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>2→3→4</b><span>欄數隨寬度變化</span></div>
+      <div><b>0.45%</b><span>大廳整頁像素差</span></div>
+      <div><b>±2px</b><span>樣式驗收容許值</span></div>
+    </div>
+    <figure class="shot">
+      <div class="duo">
+        <img src="assets/lobby-desktop.webp" alt="遊戲大廳桌機 1440 四欄版面" loading="lazy" width="1500" height="938">
+        <img class="phone" src="assets/lobby-mobile.webp" alt="遊戲大廳手機版兩個版本並排" loading="lazy" width="820" height="844">
+      </div>
+      <figcaption>桌機 1440 四欄，與手機兩個提案版本並排。</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/qa-live-vs-clone.webp" alt="細節比對：左為線上基準，右為實作" loading="lazy" width="1485" height="576">
+      <figcaption>細節比對：左邊是線上基準，右邊是實作。光暈、倒影、按鈕斜切都逐項核對。</figcaption>
+    </figure>
+  </article>
+
+  <!-- 09 -->
+  <article class="case reveal" id="case-event">
+    <div class="case-head">
+      <div>
+        <p class="label"><span class="num">09</span> · Prototype · Wireframe</p>
+        <h3>活動入口原型，<span class="soft">把版面規則直接寫進原型裡。</span></h3>
+        <p class="role">在職專案｜互動設計、規格、動態圖示</p>
+      </div>
+      <div class="pills"><span class="pill">User Flow</span><span class="pill">Wireframe</span><span class="pill">多語系</span></div>
+    </div>
+    <div class="ps">
+      <div class="ps-card problem">
+        <header><h4>Problem</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5v.5"/></svg></span></header>
+        <p>活動數量和優惠檔數會隨營運變動，從 1 個到 8 個都有可能。靜態設計稿只能畫其中幾種，開發常常要自己猜邊界狀況怎麼處理。</p>
+      </div>
+      <div class="ps-card solution">
+        <header><h4>Solution</h4><span class="ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></header>
+        <ul>
+          <li>原型可以切換語系、活動數（1、2、4、5、8 個）和優惠檔數，每種組合都能直接看到。</li>
+          <li>規則寫清楚：4 個以下單欄、5 個以上兩欄；優惠最多 3 檔、文案最多 2 行，超過就出現 More。</li>
+          <li>首頁 Wireframe 跟著後台設定即時連動；活動寶箱圖示做了 10 格動態幀。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="results">
+      <div><b>5 種</b><span>活動數量組合</span></div>
+      <div><b>3 種</b><span>語系切換</span></div>
+      <div><b>10 格</b><span>寶箱動態幀</span></div>
+    </div>
+    <figure class="shot">
+      <div class="duo even">
+        <img src="assets/event-prototype.webp" alt="活動入口下拉選單的互動原型，右下角有狀態切換面板" loading="lazy" width="1600" height="1000">
+        <img src="assets/wireframe.webp" alt="前台首頁 Wireframe，跟後台設定連動" loading="lazy" width="1440" height="900">
+      </div>
+      <figcaption>左：活動入口原型，右下角面板切換語系和數量。右：首頁 Wireframe。品牌與 Logo 都是佔位。</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="assets/chest-frames.webp" alt="活動寶箱動態幀：上排閒置晃動，下排開箱發光" loading="lazy" width="1000" height="400">
+      <figcaption>寶箱動態：上排閒置晃動，下排開箱發光。</figcaption>
+    </figure>
+  </article>
+</div></section>
+
+<section id="side" style="padding-top:32px"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="label">Side projects</p>
+    <h2>好玩的小東西，<span class="soft">也是認真做的。</span></h2>
+  </div>
+  <div class="side">
+    <article class="reveal">
+      <div class="pic pets">
+        <img src="assets/brand/pet-duo-skate.webp" alt="品牌角色桌寵在桌面上踩滑板" loading="lazy" width="832" height="480">
+        <img src="assets/brand/pet-xue-walk.webp" alt="小雪桌寵騎著白貓走路的動畫" loading="lazy" width="232" height="320">
+      </div>
+      <h3>桌面寵物</h3>
+      <p>macOS 桌面小角色，會滑板、揮手、坐下打筆電，被拖起來會掙扎。第二隻小雪騎著大白貓。</p>
+    </article>
+    <article class="reveal">
+      <div class="pic brand">
+        <img src="assets/brand/brand-avatar.webp" alt="品牌 LINE 頭像" loading="lazy" width="400" height="400">
+        <img src="assets/brand/brand-card-back.webp" alt="品牌名片背面，KEEP ROLLING 標語" loading="lazy" width="1200" height="720">
+      </div>
+      <h3>科技公司品牌識別</h3>
+      <p>Logo、名片、LINE 頭像和簡報，用同一組黃、藍、橘配色。</p>
+    </article>
+    <article class="reveal">
+      <div class="pic"><img src="assets/brand/tietie-cover.webp" alt="貼貼小編行銷助手簡報封面" loading="lazy" width="1600" height="900"></div>
+      <h3>貼貼小編</h3>
+      <p>給小店家的 AI 社群行銷助手，從產品企劃、簡報到介紹影片。</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="exp" style="padding-top:32px"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="label">Experience</p>
+    <h2>經歷</h2>
+  </div>
+  <ol class="tl reveal">
+    <li><time>2026 – 現在</time><div><strong>自由接案｜UI/UX 與網站設計</strong><p>品牌官網、主視覺、LINE 與 AI 系統、電子名片、企業內訓</p></div></li>
+    <li><time>2018.04 – 現在</time><div><strong>九七科技｜UI/UX 設計師</strong><p>多品牌前台版型與設計系統、Design QA、帶領最多 7 人設計團隊</p></div></li>
+    <li><time>2016.10 – 2018.04</time><div><strong>GAMA｜網頁設計師</strong><p>網頁設計與切版</p></div></li>
+    <li><time>2006 – 2010</time><div><strong>朝陽科技大學｜視覺傳達設計系</strong></div></li>
+  </ol>
+</div></section>
+
+<section id="contact" style="padding-top:32px;padding-bottom:0"><div class="wrap">
+  <div class="contact reveal">
+    <h2>有想做的東西嗎？<br><span>一起把它做出來。</span></h2>
+    <div class="cta">
+      <a class="btn primary" href="mailto:reality520@gmail.com">寄信給我</a>
+      <a class="btn" href="Resume_DorisYu.pdf" download="Resume_DorisYu_游筱君.pdf">履歷 PDF</a>
+    </div>
+  </div>
+  <p class="note">最後更新：<time datetime="2026-12-07">2026 年 12 月 7 日</time></p>
+</div></section>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

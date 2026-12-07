@@ -1,0 +1,19 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 註冊：人像 + 加號。肩型與 member / referrals 共用，只是整體左移讓出右側給加號。
+       加號放在與頭同高、不放右下——放右下會撞到肩線右端（實測水平淨空只剩 2 單位）。
+       實心層：肩線補 Z、加號從兩條描邊改成一個十字多邊形（半寬 2.5，與描邊視覺等重）。 -->
+  <g id="line">
+    <circle cx="26" cy="20" r="8"/>
+    <path d="M10 54 V48 A11 11 0 0 1 21 37 H31 A11 11 0 0 1 42 48 V54"/>
+    <path d="M52 13 V27"/>
+    <path d="M45 20 H59"/>
+  </g>
+  <g id="solid" fill="#000" stroke="none">
+    <circle cx="26" cy="20" r="8"/>
+    <path d="M10 54 V48 A11 11 0 0 1 21 37 H31 A11 11 0 0 1 42 48 V54 Z"/>
+    <path d="M49.5 13 H54.5 V17.5 H59 V22.5 H54.5 V27 H49.5 V22.5 H45 V17.5 H49.5 Z"/>
+  </g>
+</svg>

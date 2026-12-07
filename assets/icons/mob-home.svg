@@ -1,0 +1,8 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 手機版首頁：與 home 同一棟房子，差別在**不畫門**（現況就是這個差異）。
+       三張 home 系列的分工：home 有門、mob-home 無門、web-home 加外圈。 -->
+  <path d="M10 29 L32 10 L54 29 V54 H10 Z"/>
+</svg>

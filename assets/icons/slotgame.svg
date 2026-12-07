@@ -1,0 +1,14 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 老虎機遊戲：777 牌面（現況同題材）。
+       三個 7 走 data-sw="0.6" 的細筆重：主筆重 2.6px 畫 8 單位寬的字，
+       橫畫與斜畫會直接黏成一塊三角形。字高 14 單位（約 11px）是這個尺寸的下限。 -->
+  <rect x="8" y="18" width="48" height="28" rx="4"/>
+  <g data-sw="0.6">
+    <path d="M16 26 H24 L19 40"/>
+    <path d="M29 26 H37 L32 40"/>
+    <path d="M42 26 H50 L45 40"/>
+  </g>
+</svg>

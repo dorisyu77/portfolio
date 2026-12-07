@@ -1,0 +1,10 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 網頁版首頁：房子 + 外圈（現況就是這個構圖）。
+       房子縮到外圈內留 5 單位空白：外圈 r=26 佔到 24..28，房子外緣到 19，
+       少於這個間距兩者會黏成一塊。 -->
+  <circle cx="32" cy="32" r="26"/>
+  <path d="M19 32.5 L32 21 L45 32.5 V45 H19 Z"/>
+</svg>

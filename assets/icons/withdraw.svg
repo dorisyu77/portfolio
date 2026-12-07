@@ -1,0 +1,11 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 提款：與 deposit **同一個錢包**，只有箭頭方向相反。
+       兩張並排時是同一套設計語言——現況是「手 + 錢袋」對「手 + 錢」，看不出成對關係。 -->
+  <path d="M32 23 V10"/>
+  <path d="M25.5 16.5 L32 10 L38.5 16.5"/>
+  <path d="M15 30 H49 A5 5 0 0 1 54 35 V49 A5 5 0 0 1 49 54 H15 A5 5 0 0 1 10 49 V35 A5 5 0 0 1 15 30 Z"/>
+  <path d="M54 37 H45 A5 5 0 0 0 45 47 H54"/>
+</svg>

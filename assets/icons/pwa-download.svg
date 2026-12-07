@@ -1,0 +1,13 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 安裝 App：手機 + 向下箭頭。
+       ⚠️ 現況畫的是「箭頭 + 托盤」，跟 download（雲 + 箭頭）只差一個容器，
+       兩張並排幾乎一樣。PWA 安裝的對象是手機，換成手機外框才分得開，
+       也才說得出「裝到手機上」這件事。 -->
+  <path d="M22 6 H42 A6 6 0 0 1 48 12 V52 A6 6 0 0 1 42 58 H22 A6 6 0 0 1 16 52 V12 A6 6 0 0 1 22 6 Z"/>
+  <path d="M32 18 V38"/>
+  <path d="M24 30 L32 38 L40 30"/>
+  <path d="M26 48 H38"/>
+</svg>

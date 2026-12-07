@@ -1,0 +1,13 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 推廣：大聲公（現況同題材）。
+       ⚠️ 第一版直接套 Lucide megaphone 的細長楔形，渲染出來像一個播放鍵，
+       握把弧還飄在外面。喇叭要讀得出來，靠的是**明顯的錐度 + 尾端握把 + 音波**三件事。
+       改成：錐體開口比 44:16、尾端加握把蓋、右側一道音波弧。
+       現況那三顆星點在 2.6px 筆重下會退化成雜訊圓點，改用音波弧表達發聲。 -->
+  <path d="M14 24 L44 10 V54 L14 40 Z"/>
+  <path d="M14 27 H10 A3 3 0 0 0 7 30 V34 A3 3 0 0 0 10 37 H14"/>
+  <path d="M50 24 A10 10 0 0 1 50 40"/>
+</svg>

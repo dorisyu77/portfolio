@@ -1,0 +1,22 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 雲 + 向下箭頭。線稿版的雲下緣**開口**讓箭頭穿出來
+       （雲在上箭頭在下疊兩塊的話，52px 高度內兩者一定擠在一起）。
+       幾何取自 Lucide cloud-download（MIT）24 網格 ×2.2。
+
+       ⚠️ 實心層構圖不同：雲的路徑是開放的，自動衍生填不了，會渲染成細線雲 + 實心箭頭。
+       實心版改成「封閉的雲 + 箭頭整塊挖空」——這是實心 icon 集的標準作法，
+       箭頭穿出雲外那種畫法在實心版沒有辦法表達（同色會直接併掉）。 -->
+  <g id="line">
+    <path d="M16.91 41.39 A15.4 15.4 0 1 1 41.81 25.4 h3.94 a9.9 9.9 0 0 1 5.36 18.22"/>
+    <path d="M33.65 36.4 V54.0"/>
+    <path d="M24.85 45.2 L33.65 54.0 L42.45 45.2"/>
+  </g>
+  <g id="solid" fill="#000" stroke="none">
+    <path fill-rule="evenodd"
+          d="M16.91 45.5 A17 17 0 1 1 41.81 23.4 h3.94 a11.5 11.5 0 0 1 5.36 22.1 Z
+             M30.4 22 H36.9 V33.5 H43.5 L33.65 45.5 L23.8 33.5 H30.4 Z"/>
+  </g>
+</svg>

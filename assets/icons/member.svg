@@ -1,0 +1,22 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 人像半身。⚠️ 肩線第一版是一個純半圓弧，兩端懸空、跟頭也不相接，
+       放大看像頭下面浮著一道彩虹。改成「直邊 + 圓肩 + 平頂」的肩型，
+       兩端落在 y=54 的地平線上就收得住。
+       member / signup / referrals 三張**共用同一組頭肩比例與肩型**，
+       這是夾內一致性的來源。
+
+       ⚠️ 這張要手寫 <g id="solid">：肩線是**開放路徑**，自動衍生的
+       binary_fill_holes 填不了它，實心夾會渲染成「實心頭 + 一條細肩線」。
+       實心層只是把同一條肩線補上 Z 封閉起來，幾何完全一樣。 -->
+  <g id="line">
+    <circle cx="32" cy="20" r="9"/>
+    <path d="M16 54 V48 A12 12 0 0 1 28 36 H36 A12 12 0 0 1 48 48 V54"/>
+  </g>
+  <g id="solid" fill="#000" stroke="none">
+    <circle cx="32" cy="20" r="9"/>
+    <path d="M16 54 V48 A12 12 0 0 1 28 36 H36 A12 12 0 0 1 48 48 V54 Z"/>
+  </g>
+</svg>

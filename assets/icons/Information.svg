@@ -1,0 +1,10 @@
+<!-- 母圖規格：64×64 viewBox、內容框 8..56、stroke-width 只寫在根節點（renderer 會覆寫） -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 對話框 + i。尾巴接在左下，與框體同一筆封閉 -->
+  <path d="M18 10 H46 A8 8 0 0 1 54 18 V38 A8 8 0 0 1 46 46 H30 L21 54 L23 46 H18 A8 8 0 0 1 10 38 V18 A8 8 0 0 1 18 10 Z"/>
+  <!-- i 的點與豎，間距 2 單位（字面上本來就該近） -->
+  <path d="M32 19 V20"/>
+  <path d="M32 26 V38"/>
+</svg>

@@ -1,0 +1,16 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 賓果球兩顆，各帶號碼（與現況的 1 / 8 一致）。
+       兩球對角排列、圓心距 33.9 單位，扣掉兩個半徑 25 與兩份筆重後還有 5 單位淨空。
+       號碼走 data-sw="0.6" 的細筆重——主筆重 2.6px 畫在 r=12.5 的球裡會把球內填死。
+       8 的上下兩圈刻意相交（上小下大），那是字形本來就該相接的地方。 -->
+  <circle cx="20" cy="20" r="12.5"/>
+  <circle cx="44" cy="44" r="12.5"/>
+  <g data-sw="0.6">
+    <path d="M16 15.5 L20 13 V27"/>
+    <circle cx="44" cy="40.4" r="3.2"/>
+    <circle cx="44" cy="47.6" r="3.9"/>
+  </g>
+</svg>

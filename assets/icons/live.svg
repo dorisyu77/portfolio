@@ -1,0 +1,11 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 真人：單張撲克牌 + 黑桃。
+       ⚠️ 題材有微調。現況 08 的 live 也是「籌碼 + 黑桃」，跟 othergame 幾乎一模一樣，
+       兩張並排分不出來。改成單張牌之後，四張「賭場類」就各有各的形：
+         casino 分段輪緣籌碼／othergame 素面籌碼加黑桃／other 三張牌扇形／live 單張牌。 -->
+  <rect x="18" y="12" width="28" height="40" rx="4"/>
+  <path d="M32 20 C32 20 23 29 23 34 A5 5 0 0 0 31 37.5 L29.5 43 H34.5 L33 37.5 A5 5 0 0 0 41 34 C41 29 32 20 32 20 Z"/>
+</svg>

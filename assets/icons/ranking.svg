@@ -1,0 +1,17 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 排行：三階頒獎台，中間最高。
+       ⚠️ 題材有調整。現況 08/ranking 畫的是「一條橫桿 + 三個圓」的組織圖，
+       跟「排行榜」語意對不上（同名的 06/ranking 是皇冠加頒獎台）。
+       頒獎台是排行榜的通用符號，且在 52px 下只有三個矩形，辨識度最高。 -->
+  <path d="M24 24 H40 V54 H24 Z"/>
+  <path d="M8 34 H24 V54 H8 Z"/>
+  <path d="M40 40 H56 V54 H40 Z"/>
+  <!-- ⚠️ 第一版在最高台上加了一個「十」當標記，渲染出來就是個加號，語意錯了。
+       改成把名次「1」放進中央台身，走 data-sw 細筆重才不會把台身填滿。 -->
+  <g data-sw="0.65">
+    <path d="M29 35 L32 32 V46"/>
+  </g>
+</svg>

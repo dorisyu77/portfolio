@@ -1,0 +1,11 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 彩票：圓 + 五角星（與現況同題材）。
+       星形外接圓 r=13、內接 r=5.2（0.4 倍），這個比例的星角在 2.6px 筆重下才不會鈍掉；
+       常見的 0.382 黃金比在這個尺寸角太尖，尖端會被抗鋸齒吃掉。 -->
+  <circle cx="32" cy="32" r="24"/>
+  <path d="M32 19 L35.06 28.42 L44.96 28.42 L36.95 34.24 L40.01 43.66
+           L32 37.84 L23.99 43.66 L27.05 34.24 L19.04 28.42 L28.94 28.42 Z"/>
+</svg>

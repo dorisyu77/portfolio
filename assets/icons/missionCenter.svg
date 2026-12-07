@@ -1,0 +1,15 @@
+<!-- 母圖規格：64×64 viewBox、內容框由 renderer 自動填滿；stroke-width 只寫在根節點 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"
+     fill="none" stroke="#000" stroke-width="4"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- 任務中心：靶心 + 四向準星（與現況同題材）。
+       三層半徑 22 / 13 / 4，相鄰之間留 5 單位空白（扣掉筆重後約 4px）。
+       準星從外圈往外伸 6 單位，不往內伸——往內會壓到中圈。 -->
+  <circle cx="32" cy="32" r="22"/>
+  <circle cx="32" cy="32" r="13"/>
+  <circle cx="32" cy="32" r="4"/>
+  <path d="M32 10 V4"/>
+  <path d="M32 54 V60"/>
+  <path d="M10 32 H4"/>
+  <path d="M54 32 H60"/>
+</svg>
